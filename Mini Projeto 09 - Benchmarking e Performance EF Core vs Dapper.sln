@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "benchmarks", "benchmarks", "{66320409-64EC-F7C5-3DEF-65E7510DAAD1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccess.Benchmarks", "benchmarks\DataAccess.Benchmarks\DataAccess.Benchmarks.csproj", "{D81CFED7-74DC-C394-39B8-F40C1AB14164}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D81CFED7-74DC-C394-39B8-F40C1AB14164}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D81CFED7-74DC-C394-39B8-F40C1AB14164}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D81CFED7-74DC-C394-39B8-F40C1AB14164}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D81CFED7-74DC-C394-39B8-F40C1AB14164}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D81CFED7-74DC-C394-39B8-F40C1AB14164} = {66320409-64EC-F7C5-3DEF-65E7510DAAD1}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F57D831C-1C36-420A-A76F-55A46E20974C}
+	EndGlobalSection
+EndGlobal

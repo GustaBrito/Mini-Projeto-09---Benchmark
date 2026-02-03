@@ -1,0 +1,17 @@
+bin/
+obj/
+.vs/
+.idea/
+BenchmarkDotNet.Artifacts/
+*.user
+*.suo
+*.cache
+*.log
+*.pdb
+*.nupkg
+*.snupkg
+*.ilc
+*.dotnet.*
+*.db
+*.db-shm
+*.db-wal
